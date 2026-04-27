@@ -26,4 +26,4 @@ I am currently focusing on solving the following architectural challenge:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/bekassyl01/pharmacy-admin-panel
+   git clone https://github.com/bekassyl01/pharmacy-admin-panel.git
